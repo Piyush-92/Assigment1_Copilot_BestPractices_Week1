@@ -1,0 +1,2 @@
+# Assigment1_Copilot_BestPractices_Week1
+Assignments for Copilot_BestPractices
